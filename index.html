@@ -2,6 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>اتحاد النخبة والرواد | معك من التأسيس إلى التفوق</title>
 <meta name="claude:search" content="Arabic right-to-left company website for a Saudi management consulting firm. Visitors read about its services, restaurant consulting, working method and contact options, and can start a WhatsApp chat. Dark green and gold design with service cards and a hero section. A business landing page or corporate profile site.">
@@ -147,7 +149,7 @@ footer{background:var(--green-deep);color:rgba(255,255,255,.7);padding:34px 0;ma
       <a href="#contact">تواصل معنا</a>
     </nav>
     <a class="btn btn-green" href="https://wa.me/966560469603" target="_blank" rel="noopener">احجز استشارة</a>
-    <button class="menu-btn" aria-label="القائمة" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+    <button class="menu-btn" aria-label="القائمة" id="menuBtn">☰</button>
   </div>
 </header>
 
@@ -287,11 +289,6 @@ footer{background:var(--green-deep);color:rgba(255,255,255,.7);padding:34px 0;ma
   <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
 </a>
 
-<script>
-document.getElementById('y').textContent=new Date().getFullYear();
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
+<script src="main.js" defer></script>
 </body>
 </html>
