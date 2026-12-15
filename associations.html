@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خدمات الجمعيات والمؤسسات الأهلية | اتحاد النخبة والرواد</title>
+<meta name="claude:search" content="Arabic right-to-left services page for nonprofit associations from a Saudi management consulting firm. Visitors read about governance services, an association management program, QR document stamping and website design, then start a WhatsApp chat. Dark green and gold design with service cards. A nonprofit services landing page.">
+
+<meta name="description" content="خدمات اتحاد النخبة والرواد للجمعيات والمؤسسات الأهلية في السعودية: تقييم جاهزية الحوكمة، السياسات واللوائح، التقرير السنوي، برنامج إدارة الجمعية، اعتماد المستندات بختم QR، والموقع التعريفي.">
+<meta name="theme-color" content="#0B3D2E">
+<meta property="og:title" content="خدمات الجمعيات والمؤسسات الأهلية — اتحاد النخبة والرواد">
+<meta property="og:description" content="حوكمة جمعيتك وتقنيتها من جهة واحدة، وبيانات الجمعية في سحابة باسمها داخل المملكة.">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:url" content="https://inr.sa/associations.html">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://inr.sa/associations.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23035D12'/%3E%3Cpath d='M14 44 L32 16 L50 44' fill='none' stroke='%23F7CD53' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22 44 L32 28 L42 44' fill='none' stroke='%23F7CD53' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/tajawal.css">
+<style>
+:root{
+  --green:#0B3D2E; --green-2:#0F5A43; --green-logo:#035D12; --green-deep:#08241C;
+  --gold:#C9A24B; --gold-light:#E4C77A; --gold-logo:#F7CD53;
+  --blue:#14305C; --bg:#F7F5EF; --text:#1D2A26; --muted:#5b6a65; --white:#fff;
+  --radius:18px; --shadow:0 10px 30px rgba(8,36,28,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:17px}
+a{color:inherit;text-decoration:none}
+.container{width:min(1140px,92%);margin-inline:auto}
+section{padding:88px 0}
+.eyebrow{display:inline-block;color:var(--gold);font-weight:700;font-size:.95rem;letter-spacing:.5px;margin-bottom:10px}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem);color:var(--green);line-height:1.35;margin-bottom:14px}
+.lead{color:var(--muted);max-width:680px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,245,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(11,61,46,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);font-size:1.15rem}
+.brand svg{width:44px;height:44px}
+.brand small{display:block;font-weight:500;color:var(--gold);font-size:.75rem;line-height:1.2}
+.links{display:flex;gap:28px;font-weight:500}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:700;transition:.25s;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn-gold{background:var(--gold);color:var(--green-deep)}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-outline{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-2)}
+.menu-btn{display:none;background:none;border:0;padding:8px;color:var(--green);cursor:pointer;border-radius:10px}
+.menu-btn svg{width:28px;height:28px;display:block;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.menu-btn:focus-visible,.btn:focus-visible,.links a:focus-visible,.card-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.hero{background:radial-gradient(circle at 15% 20%,rgba(201,162,75,.18),transparent 40%),linear-gradient(135deg,var(--green-deep),var(--green) 55%,var(--green-2));color:#fff;padding:110px 0 120px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border:2px solid rgba(228,199,122,.18);border-radius:50%}
+.hero::before{content:"";position:absolute;inset:auto auto -30% -8%;width:380px;height:380px;border:2px solid rgba(228,199,122,.12);border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.3;margin-bottom:18px}
+.hero h1 span{color:var(--gold-light)}
+.hero .slogan{display:block;color:var(--gold-light);font-weight:700;font-size:1.05rem;margin-bottom:12px}
+.hero p{color:rgba(255,255,255,.85);font-size:1.12rem;max-width:560px;margin-bottom:32px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(228,199,122,.25);border-radius:24px;padding:30px}
+.hero-card h3{color:var(--gold-light);margin-bottom:16px;font-size:1.15rem}
+.hero-card ul{list-style:none;display:grid;gap:12px}
+.hero-card li{display:flex;gap:10px;align-items:flex-start;color:rgba(255,255,255,.9)}
+.hero-card li::before{content:"";flex:0 0 18px;height:18px;margin-top:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F7CD53' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.card{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);border-top:4px solid transparent;transition:.3s}
+.card:hover{transform:translateY(-6px);border-top-color:var(--gold)}
+.icon{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,var(--green),var(--green-2));display:grid;place-items:center;margin-bottom:18px}
+.icon svg{width:28px;height:28px;stroke:var(--gold-light);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{color:var(--green);font-size:1.22rem;margin-bottom:8px}
+.card{display:flex;flex-direction:column}
+.card p{color:var(--muted);font-size:.98rem;flex:1}
+.card-link{margin-top:16px;color:var(--green);font-weight:700;font-size:.95rem;align-self:flex-start;border-bottom:2px solid var(--gold-light)}
+.card-link:hover{color:var(--gold)}
+.card.featured{background:var(--green);border-top-color:var(--gold)}
+.card.featured h3{color:#fff}.card.featured p{color:rgba(255,255,255,.82)}
+.card.featured .icon{background:var(--gold)}.card.featured .icon svg{stroke:var(--green-deep)}
+.card.featured .card-link{color:var(--gold-light)}
+.tag{display:inline-block;background:rgba(228,199,122,.18);color:var(--gold-light);font-size:.8rem;font-weight:700;padding:2px 12px;border-radius:999px;margin-bottom:8px;align-self:flex-start}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.section-head .lead{max-width:520px}
+
+/* restaurants highlight */
+.highlight{background:var(--green);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.highlight h2{color:#fff}
+.highlight .lead{color:rgba(255,255,255,.8)}
+.problems{display:grid;gap:14px}
+.problem{background:rgba(255,255,255,.06);border-right:4px solid var(--gold);padding:14px 18px;border-radius:12px}
+.problem b{color:var(--gold-light)}
+.offer{grid-column:1/-1;background:var(--bg);color:var(--text);border-radius:22px;padding:30px 34px;display:grid;grid-template-columns:1.3fr 1fr auto;gap:30px;align-items:center}
+.offer .tag{background:rgba(11,61,46,.08);color:var(--green)}
+.offer h3{color:var(--green);font-size:1.5rem;line-height:1.4;margin-bottom:6px}
+.offer p{color:var(--muted);font-size:.98rem}
+.price{display:flex;align-items:baseline;gap:8px;color:var(--green);font-weight:800}
+.price strong{font-size:2.6rem;line-height:1}
+.price span{font-size:1.1rem}
+.support{display:inline-block;margin-top:10px;background:var(--gold);color:var(--green-deep);font-weight:800;padding:4px 14px;border-radius:999px;font-size:.95rem}
+.offer small{display:block;margin-top:8px;color:var(--muted);font-size:.85rem;line-height:1.6}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;right:24px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--green-deep);font-weight:800;display:grid;place-items:center}
+.step h3{color:var(--green);margin:10px 0 6px;font-size:1.1rem}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* why */
+.why{background:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 40px;margin-top:40px}
+.why-item{display:grid;grid-template-columns:56px 1fr;gap:4px 18px;padding:22px 0;border-bottom:1px solid rgba(11,61,46,.1)}
+.why-item .dot{grid-row:span 2;width:56px;height:56px;border-radius:16px;background:rgba(201,162,75,.14);display:grid;place-items:center}
+.why-item .dot svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.why-item h3{color:var(--green);font-size:1.08rem;margin-bottom:6px}
+.why-item p{color:var(--muted);font-size:.94rem}
+
+/* contact */
+.contact{background:linear-gradient(135deg,var(--blue),#0d2244);color:#fff;border-radius:28px;padding:60px;text-align:center}
+.contact h2{color:#fff}
+.contact .lead{color:rgba(255,255,255,.8);margin:0 auto 30px}
+.contact .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+footer{background:var(--green-deep);color:rgba(255,255,255,.7);padding:34px 0;margin-top:88px;font-size:.95rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.foot b{color:var(--gold-light)}
+
+.wa-float{position:fixed;bottom:22px;left:22px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2);z-index:60;transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+
+/* المحتوى ظاهر دائمًا (بدون إخفاء)؛ حركة انزلاق خفيفة فقط مع JavaScript ولمن لا يطلب تقليل الحركة */
+@media (prefers-reduced-motion:no-preference){
+  .js .reveal{transform:translateY(10px);transition:transform .45s ease}
+  .js .reveal.show{transform:none}
+}
+
+@media(max-width:960px){
+  .hero-grid,.highlight{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps,.why-grid{grid-template-columns:repeat(2,1fr)}
+  .links{display:none;position:absolute;top:76px;inset-inline:0;background:var(--bg);flex-direction:column;padding:20px 6%;gap:16px;border-bottom:1px solid rgba(0,0,0,.06)}
+  .links.open{display:flex}
+  .menu-btn{display:block}
+  .nav .btn-green{display:none}
+  .offer{grid-template-columns:1fr 1fr}
+  .offer .btn{grid-column:1/-1;justify-content:center}
+}
+@media(max-width:600px){
+  section{padding:64px 0}
+  .grid,.steps,.why-grid{grid-template-columns:1fr}
+  .highlight,.contact{padding:34px 24px}
+  .steps{row-gap:34px}
+  .why-grid,.offer{grid-template-columns:1fr}
+  .offer{padding:26px 22px;gap:18px}
+  .wa-float{width:52px;height:52px;bottom:16px;left:16px}
+  .wa-float svg{width:28px;height:28px}
+  footer{padding-bottom:90px}
+}
+
+/* صفحة الجمعيات */
+.np-page .highlight{background:linear-gradient(135deg,var(--green-deep),var(--green))}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{background:rgba(255,255,255,.08);border:1px solid rgba(228,199,122,.3);color:#fff;border-radius:999px;padding:4px 14px;font-size:.88rem;font-weight:500}
+.chip.soon{background:var(--gold);color:var(--green-deep);border-color:var(--gold);font-weight:700}
+.links a[aria-current="page"]{color:var(--gold)}
+</style>
+</head>
+<body class="np-page">
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="اتحاد النخبة والرواد — الصفحة الرئيسية">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#035D12"/><path d="M14 44 L32 16 L50 44" fill="none" stroke="#F7CD53" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 44 L32 28 L42 44" fill="none" stroke="#F7CD53" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>اتحاد النخبة والرواد<small>معك من التأسيس إلى التفوق</small></span>
+    </a>
+    <nav class="links" id="links">
+      <a href="index.html">الرئيسية</a>
+      <a href="#governance">الحوكمة</a>
+      <a href="#tech">البرنامج والتقنية</a>
+      <a href="#data">بيانات الجمعية</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn btn-green" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">تواصل عن جمعيتك</a>
+    <button class="menu-btn" aria-label="القائمة" aria-controls="links" aria-expanded="false" id="menuBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="slogan">للجمعيات والمؤسسات الأهلية</span>
+      <h1>حوكمة جمعيتك <span>وتقنيتها</span><br>من جهة واحدة</h1>
+      <p>نساعد الجمعيات والمؤسسات الأهلية في المملكة على تطبيق قواعد الحوكمة، وتنظيم الإدارة، وتحويل العمل اليومي إلى نظام إلكتروني تبقى بياناته ملكًا للجمعية.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">ابدأ محادثة على واتساب</a>
+        <a class="btn btn-outline" href="#governance">خدمات الحوكمة</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>كيف نساعد جمعيتك؟</h3>
+      <ul>
+        <li>تقييم جاهزية الجمعية لقواعد الحوكمة</li>
+        <li>السياسات واللوائح والتقرير السنوي</li>
+        <li>برنامج لإدارة عمليات الجمعية على مقاس احتياجها</li>
+        <li>اعتماد المستندات بختم QR مع «مختوم»</li>
+        <li>موقع تعريفي يدعم الشفافية والإفصاح</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="governance">
+  <div class="container section-head">
+    <div>
+      <span class="eyebrow">الحوكمة والتنظيم</span>
+      <h2>خدمات مبنية على قواعد الحوكمة المعتمدة للجمعيات</h2>
+    </div>
+    <p class="lead">كل خدمة هنا مرتبطة بمتطلب منشور على الجمعيات في قواعد الحوكمة ومعايير التقييم، فتعرف جمعيتك لماذا تحتاجها وماذا تستفيد منها.</p>
+  </div>
+  <div class="container grid">
+    <div class="card featured reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <span class="tag">نقطة البداية</span>
+      <h3>تقييم جاهزية الحوكمة</h3>
+      <p>فحص للفجوات بين وضع الجمعية الحالي ومتطلبات معيار الامتثال والالتزام ومعيار الشفافية والإفصاح، مع خطة واضحة لسدّها قبل التقييم السنوي.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%AA%D9%82%D9%8A%D9%8A%D9%85%20%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9%20%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%AA%D9%86%D8%A7%20%28WEB-NP-G%29" target="_blank" rel="noopener">اطلب التقييم</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 18h4"/></svg></div>
+      <h3>حزمة السياسات واللوائح</h3>
+      <p>صلاحيات المجلس، وتعارض المصالح، والإبلاغ عن المخالفات، وخصوصية البيانات، وحفظ الوثائق، وجمع التبرعات، والعلاقة مع المستفيدين والشكاوى.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+      <h3>مواءمة مع قواعد الحوكمة الجديدة</h3>
+      <p>تحديث لوائح الجمعية وتشكيل لجانها بما يتوافق مع قواعد حوكمة الجمعيات والمؤسسات الأهلية الصادرة في 2026.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+      <h3>التقرير السنوي والإفصاح</h3>
+      <p>إعداد التقرير السنوي بما يشمله من بيانات المجلس واللجان والاجتماعات والحضور، وتجهيز ما يُنشر للإفصاح.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
+      <h3>مجلس الإدارة واللجان</h3>
+      <p>تقييم أداء المجلس واللجان، وبرنامج تعريفي للأعضاء الجدد، وتنظيم الاجتماعات والمحاضر والقرارات.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+      <h3>الموارد البشرية والمتطوعون</h3>
+      <p>لائحة الموارد البشرية، والهيكل التنظيمي والأوصاف الوظيفية، والميثاق الأخلاقي، وآلية واضحة لإدارة المتطوعين.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+      <h3>الخطة الاستراتيجية والتشغيلية</h3>
+      <p>أهداف استراتيجية وخطة تشغيلية ومؤشرات أداء قابلة للقياس والمتابعة والنشر.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M9 4h6M8 4h8v3H8zM6 6H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-1"/><path d="M8 13l3 3 5-6"/></svg></div>
+      <h3>الأدلة الإجرائية والرقابة الداخلية</h3>
+      <p>أدلة إجراءات للعمل اليومي، وضوابط رقابة داخلية تدعم عمل لجنة المراجعة، وتأهيل لشهادة الجودة ISO 9001.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+    <div class="card reveal">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6.5c0-1.9-2.2-3.5-5-3.5S7 4.6 7 6.5 9.2 10 12 10s5 1.6 5 3.5S14.8 17 12 17s-5-1.6-5-3.5"/></svg></div>
+      <h3>الاستدامة المالية والمنح</h3>
+      <p>دراسات جدوى للمشاريع الوقفية والاستثمارية، وتجهيز طلبات المنح للجهات المانحة.</p>
+      <a class="card-link" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">اسأل عن الخدمة</a>
+    </div>
+  </div>
+</section>
+
+<section id="tech" style="padding-top:0">
+  <div class="container">
+    <div class="highlight reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--gold-light)">البرنامج والتقنية</span>
+        <h2>برنامج إدارة الجمعية… على مقاس احتياجها</h2>
+        <p class="lead">تعبّي الجمعية استبيان احتياج قصيرًا، ونجهّز لها برنامجًا يجمع عملها اليومي في مكان واحد. يبدأ بالإدارات الأساسية، وتُضاف باقي الإدارات تباعًا في تحديثات.</p>
+        <div class="chips" aria-label="الإدارات الأساسية في البرنامج">
+          <span class="chip">خدمات المستفيدين</span>
+          <span class="chip">لجان المساعدات</span>
+          <span class="chip">الشؤون المالية</span>
+          <span class="chip">مجلس الإدارة</span>
+          <span class="chip">الأعضاء والجمعية العمومية</span>
+          <span class="chip">الحوكمة</span>
+          <span class="chip">المستندات مع «مختوم»</span>
+          <span class="chip">التقارير والإحصائيات</span>
+          <span class="chip">الموقع الإلكتروني</span>
+          <span class="chip">المكتب الإلكتروني</span>
+          <span class="chip">التطوع</span>
+          <span class="chip soon">إدارات أخرى قريبًا</span>
+        </div>
+      </div>
+      <div class="problems">
+        <div class="problem"><b>برنامج إدارة الجمعية</b> — المستفيدون والمساعدات والمالية والمجلس والجمعية العمومية والتقارير في نظام واحد، يعمل من الجوال والكمبيوتر.</div>
+        <div class="problem"><b>«مختوم» لاعتماد المستندات</b> — ختم QR على المحاضر والخطابات والشهادات، يتحقق منه أي شخص برابط واحد دون تحميل تطبيق.</div>
+        <div class="problem"><b>موقع تعريفي للجمعية</b> — تصميم خاص بهوية جمعيتك، يعرض اللوائح والتقارير والأهداف كما تطلب معايير الشفافية والإفصاح.</div>
+        <div class="problem"><b>حوكمة من داخل البرنامج</b> — البرنامج والاستشارة من جهة واحدة، فتطبّق الجمعية قواعد الحوكمة ومعها مستشار.</div>
+      </div>
+      <div class="offer">
+        <div>
+          <span class="tag">للجمعيات</span>
+          <h3>ابدأ باستبيان الاحتياج</h3>
+          <p>أخبرنا عن جمعيتك وما تحتاجه، ونرسل لك الاستبيان ونقترح الإدارات والخدمات المناسبة لها.</p>
+        </div>
+        <div>
+          <span class="support">خطوة أولى بسيطة</span>
+          <small>الاستبيان والتواصل الأول على واتساب.</small>
+        </div>
+        <a class="btn btn-green" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A7%D8%B3%D8%AA%D8%A8%D9%8A%D8%A7%D9%86%20%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%28WEB-NP-T%29" target="_blank" rel="noopener">اطلب الاستبيان</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="data" class="why">
+  <div class="container">
+    <span class="eyebrow">بيانات الجمعية</span>
+    <h2>بيانات جمعيتك ملك جمعيتك</h2>
+    <p class="lead">بيانات المستفيدين حساسة، ولهذا يحفظ البرنامج البيانات في حساب سحابي باسم الجمعية داخل المملكة، ولا يحتفظ الاتحاد بملفاتها.</p>
+  </div>
+  <div class="container why-grid">
+    <div class="why-item reveal"><div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.5A3.75 3.75 0 0 1 17.5 18z"/></svg></div><h3>سحابة باسم الجمعية</h3><p>الحساب السحابي تملكه الجمعية، ويساعد الاتحاد في إعداده بصلاحيات تمنحها الجمعية وتسحبها متى شاءت.</p></div>
+    <div class="why-item reveal"><div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg></div><h3>داخل المملكة</h3><p>تُحفظ البيانات لدى مزود سحابي داخل المملكة، لأن نظام حماية البيانات الشخصية يقيّد نقل البيانات الحساسة إلى الخارج.</p></div>
+    <div class="why-item reveal"><div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg></div><h3>حرية الخروج</h3><p>تصدّر الجمعية كل بياناتها في أي وقت، لأن الحساب باسمها من البداية.</p></div>
+    <div class="why-item reveal"><div class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>صلاحيات وسجل دخول</h3><p>كل مستخدم يرى ما يخصه فقط، وكل دخول وتعديل مسجّل، ليسهل على الجمعية الوفاء بالتزامات حماية البيانات.</p></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container center">
+    <span class="eyebrow">كيف نبدأ مع جمعيتك</span>
+    <h2>من أول محادثة حتى التشغيل</h2>
+  </div>
+  <div class="container steps">
+    <div class="step reveal"><h3>الاستبيان</h3><p>نتعرف على جمعيتك وأنشطتها وما تحتاجه فعلًا.</p></div>
+    <div class="step reveal"><h3>التقييم</h3><p>نقيس جاهزية الحوكمة ونحدد الأولويات.</p></div>
+    <div class="step reveal"><h3>التنفيذ</h3><p>نجهّز اللوائح والبرنامج والموقع مع فريق الجمعية.</p></div>
+    <div class="step reveal"><h3>التدريب والمتابعة</h3><p>تدريب بالعربي، وزيارات ميدانية في منطقة المدينة المنورة، وعمل عن بُعد لباقي مناطق المملكة.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact reveal">
+      <span class="eyebrow" style="color:var(--gold-light)">تواصل معنا</span>
+      <h2>جمعيتك جاهزة للخطوة التالية؟</h2>
+      <p class="lead">تواصل معنا وأخبرنا عن جمعيتك، ونقترح عليك البداية الأنسب لها.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener">واتساب: 0560469603</a>
+        <a class="btn btn-outline" href="tel:+966560469603">اتصل بنا</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <div><b>اتحاد النخبة والرواد</b> — معك من التأسيس إلى التفوق</div>
+    <div>المملكة العربية السعودية • © <span id="y"></span> جميع الحقوق محفوظة • <a href="privacy.html">سياسة الخصوصية</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/966560469603?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA%20%28WEB-NP%29" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<script src="main.js" defer></script>
+</body>
+</html>
